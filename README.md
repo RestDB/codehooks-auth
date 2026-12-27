@@ -1,12 +1,14 @@
 # codehooks-auth
+
+> **Which sign-in should you use?** For most apps we recommend an authentication service such as [Clerk](https://clerk.com), [Auth0](https://auth0.com) or [Stack Auth](https://stack-auth.com). Codehooks checks their tokens for you once you set a [JWKS URL](https://codehooks.io/docs/authentication#authenticate-users-with-jwt-using-jwks). For simple sign-in, Codehooks has [passkey sign-in](https://codehooks.io/docs/passkeys) built in (you turn it on per space, and there are no login pages to build).
+>
+> This library is still available for those who want to run their own sign-in.
+
 Open source authentication library for Codehooks.io REST API backends. 
 
 **codehooks-auth** is a library that provides easy-to-use authentication functionality for Codehooks.io REST API backends (and any client side web app). It supports various authentication methods, including one time password authentication and OAuth (Google and Github).
 
 The **codehooks-auth** library aims to provide a simple and easy to use alternative for those who prefer not to use commercial providers or for those who need more control over the authentication process.
-
->Note: Codehooks.io also supports leading JWT based authentication providers like [Auth0.com](https://auth0.com) and [Clerk.com](https://clerk.com). 
-
 
 ## Features
 
